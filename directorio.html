@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Directorio | Portal de Coordinación Docente - UC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      body { font-family: 'Montserrat', sans-serif; }
+      :root { --color-primary: #004990; --color-secondary: #f27d00; }
+       .page-header-bg {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://placehold.co/1920x300/e2e8f0/e2e8f0?text=.');
+        background-size: cover;
+        background-position: center;
+      }
+    </style>
+</head>
+<body class="bg-gray-50">
+  <div class="min-h-screen flex flex-col">
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <div class="flex-shrink-0">
+            <a href="index.html" class="flex items-center space-x-3">
+              <svg class="h-10 w-auto" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="48" fill="var(--color-primary)"/>
+                <path d="M30 70L50 30L70 70H30Z" fill="var(--color-secondary)"/>
+                <path d="M40 70L50 50L60 70H40Z" fill="white"/>
+              </svg>
+              <div class="flex flex-col">
+                <span class="font-extrabold text-sm md:text-lg" style="color: var(--color-primary);">Coordinación Académica</span>
+                <span class="text-xs md:text-sm font-medium text-gray-500">Ingeniería de Sistemas e Informática e Ingeniería Empresarial</span>
+              </div>
+            </a>
+          </div>
+          <nav class="hidden md:block">
+            <div class="flex items-center space-x-4">
+              <a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Inicio</a>
+              <a href="comunicados.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Comunicados</a>
+              <a href="enlaces.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Enlaces Académicos</a>
+              <a href="calendario.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Calendario</a>
+              <a href="formatos.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Formatos</a>
+              <a href="normativa.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Normativa</a>
+              <a href="capacitaciones.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Capacitaciones</a>
+              <a href="directorio.html" class="px-3 py-2 rounded-md text-sm font-medium text-white" style="background-color: var(--color-secondary);">Directorio</a>
+            </div>
+          </nav>
+          <div class="md:hidden">
+            <button id="menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:bg-gray-200 focus:outline-none">
+              <span class="sr-only">Abrir menú principal</span>
+              <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+          <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Inicio</a>
+          <a href="comunicados.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Comunicados</a>
+          <a href="enlaces.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Enlaces Académicos</a>
+          <a href="calendario.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Calendario</a>
+          <a href="formatos.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Formatos</a>
+          <a href="normativa.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Normativa</a>
+          <a href="capacitaciones.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Capacitaciones</a>
+          <a href="directorio.html" class="block px-3 py-2 rounded-md text-base font-medium text-white" style="background-color: var(--color-secondary);">Directorio</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-grow">
+      <div class="page-header-bg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 text-white text-center">
+          <h1 class="text-4xl md:text-5xl font-extrabold">Directorio de Contacto</h1>
+          <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-200">Canales de comunicación para consultas académicas y administrativas.</p>
+        </div>
+      </div>
+      
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <h2 class="text-xl font-bold mb-4" style="color: var(--color-primary);">Coordinación Académica</h2>
+                <div class="space-y-4 text-gray-700">
+                    <div class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3 mt-1 flex-shrink-0 text-orange-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 2a.75.75 0 01.75.75v.008l.008.006.012.007.016.007.02.008.024.008.028.008.032.008.038.008.042.007.048.007.052.006.058.006.062.005.068.004.072.004.08.003.085.002.09.002.095.001.1.001h.105c.094.001.19-.001.285-.004.095-.002.19-.005.285-.01.19-.01.38-.027.57-.052.19-.024.38-.056.57-.095.095-.02.19-.044.285-.072.095-.028.19-.06.285-.098.19-.075.38-.168.57-.278l.19-.115.095-.06.095-.065.09-.07.085-.075.08-.08.075-.085.07-.09.065-.095.06-.095c.05-.095.092-.19.13-.285.038-.095.07-.19.098-.285.028-.095.05-.19.072-.285.02-.095.044-.19.06-.285.018-.096.03-.19.048-.285.01-.095.02-.19.028-.285.008-.095.012-.19.018-.285.005-.095.008-.19.01-.285.002-.095.004-.19.004-.285a.75.75 0 01-1.5 0c0 .09-.002.175-.004.26-.002.08-.005.16-.01.24-.004.08-.01.16-.015.24-.005.08-.012.16-.02.24-.008.08-.018.16-.028.24-.01.08-.024.16-.04.24-.015.08-.032.16-.05.24-.02.08-.04.16-.064.24-.023.08-.05.16-.078.24-.028.08-.06.155-.094.23-.034.075-.07.148-.11.22-.04.07-.08.14-.125.21-.045.07-.095.14-.145.205-.05.065-.1.13-.155.195-.055.065-.11.125-.17.185-.06.06-.12.118-.18.17s-.12.103-.18.15-.12.09-.18.13a.75.75 0 01-1.06 0l-11-11a.75.75 0 010-1.06l11-11a.75.75 0 011.06 0l11 11a.75.75 0 010 1.06l-11 11a.75.75 0 01-1.06 0l-5.72-5.72a.75.75 0 011.06-1.06l5.22 5.22z" clip-rule="evenodd" /></svg>
+                        <p><span class="font-semibold">Carreras:</span> Ingeniería de Sistemas e Informática, Ingeniería Empresarial</p>
+                    </div>
+                    <div class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3 mt-1 flex-shrink-0 text-orange-500" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zM4 8a1 1 0 011 1v1a1 1 0 11-2 0V9a1 1 0 011-1zM15 8a1 1 0 011 1v1a1 1 0 11-2 0V9a1 1 0 011-1zM10 5a1 1 0 011 1v1a1 1 0 11-2 0V6a1 1 0 011-1zM5 12a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM15 12a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM10 9a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1z" /><path d="M2 10a8 8 0 1115.32 4.416l-2.3-2.3a1 1 0 10-1.414 1.414l2.3 2.3A8 8 0 012 10z" /></svg>
+                        <p><span class="font-semibold">Modalidad:</span> A Distancia</p>
+                    </div>
+                    <div class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3 mt-1 flex-shrink-0 text-orange-500" viewBox="0 0 20 20" fill="currentColor"><path d="M2.003 5.884L10 2.08l7.997 3.804A2 2 0 0119 7.72V16a2 2 0 01-2 2H3a2 2 0 01-2-2V7.72a2 2 0 011.003-1.836zM12 11a2 2 0 10-4 0 2 2 0 004 0zM4 11a1 1 0 100-2 1 1 0 000 2zm12 0a1 1 0 100-2 1 1 0 000 2z" /></svg>
+                        <p><span class="font-semibold">Correo:</span> <a href="mailto:coordinacion.sistemas.ad@continental.edu.pe" class="ml-1 hover:underline font-medium" style="color: var(--color-secondary);">coordinacion.sistemas.ad@continental.edu.pe</a></p>
+                    </div>
+                    <div class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3 mt-1 flex-shrink-0 text-orange-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.414-1.415L11 9.586V6z" clip-rule="evenodd" /></svg>
+                        <p><span class="font-semibold">Horario de atención:</span> Lunes a Viernes de 9:00 a 18:00 hrs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <h2 class="text-xl font-bold mb-4" style="color: var(--color-primary);">Canales de Soporte</h2>
+                <p class="text-gray-600 mb-6">Utilice los siguientes botones para contactar con los equipos correspondientes.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="mailto:coordinacion.sistemas.ad@continental.edu.pe" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 border border-transparent text-sm font-medium rounded-md text-white shadow-sm transition-colors duration-200 hover:opacity-90" style="background-color: var(--color-secondary);"><span>Correo</span><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path d="M2.003 5.884L10 2.08l7.997 3.804A2 2 0 0119 7.72V16a2 2 0 01-2 2H3a2 2 0 01-2-2V7.72a2 2 0 011.003-1.836zM12 11a2 2 0 10-4 0 2 2 0 004 0z" /></svg></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 border border-transparent text-sm font-medium rounded-md text-white shadow-sm transition-colors duration-200 hover:opacity-90" style="background-color: var(--color-secondary);"><span>Mesa de Ayuda</span><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd" /></svg></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 border border-transparent text-sm font-medium rounded-md text-white shadow-sm transition-colors duration-200 hover:opacity-90" style="background-color: var(--color-secondary);"><span>Teams</span><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd" /></svg></a>
+                </div>
+            </div>
+        </div>
+      </div>
+    </main>
+
+    <footer style="background-color: var(--color-primary);" class="text-white">
+      <div class="container mx-auto py-6 px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-sm">&copy; 2024 Universidad Continental. Todos los derechos reservados.</p>
+        <p class="text-xs mt-1">Este es un portal de coordinación interna para docentes.</p>
+      </div>
+    </footer>
+  </div>
+  <script>
+    const menuButton = document.getElementById('menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuButton && mobileMenu) {
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    }
+  </script>
+</body>
+</html>

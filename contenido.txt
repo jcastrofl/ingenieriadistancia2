@@ -1,0 +1,276 @@
+
+--- CONTENIDO DEL PORTAL DE COORDINACIÓN DOCENTE ---
+
+Este archivo contiene todo el texto del sitio web para facilitar el proceso de copiar y pegar en Google Sites o cualquier otra plataforma.
+
+---
+### PÁGINA: INICIO (index.html)
+---
+
+**Título de la página:** Inicio | Portal de Coordinación Docente - UC
+
+**Encabezado:**
+- Título Principal: Coordinación Académica
+- Subtítulo: Ingeniería de Sistemas e Informática e Ingeniería Empresarial
+
+**Banner Principal:**
+- Título: Portal de Coordinación Docente
+- Texto: Un espacio informativo centralizado para la coordinación académica de las carreras de Ingeniería.
+
+**Sección: Accesos Rápidos:**
+- Título de Sección: Accesos Rápidos
+- Botones:
+  - Calendario Académico
+  - Formatos y Documentos
+  - Aulas Virtuales
+  - Normativa Institucional
+  - Mesa de Ayuda
+  - Biblioteca Virtual
+
+**Sección: Últimos Comunicados:**
+- Título de Sección: Últimos Comunicados
+- Enlace: Ver todos
+
+- **Comunicado 1:**
+  - Fecha: 01 de Agosto, 2024
+  - Título: Inicio del Periodo Académico 2024-2
+  - Texto: Se da la bienvenida a todos los docentes al nuevo periodo académico. Consultar el calendario para fechas clave.
+  - Botón: Ver más
+
+- **Comunicado 2:**
+  - Fecha: 25 de Julio, 2024
+  - Título: Actualización de Plantillas de Sílabos
+  - Texto: Las nuevas plantillas para sílabos ya están disponibles en la sección de Formatos y Documentos.
+  - Botón: Ver más
+
+- **Comunicado 3:**
+  - Fecha: 20 de Julio, 2024
+  - Título: Capacitación sobre Uso de IA en la Educación
+  - Texto: Invitamos a la próxima capacitación sobre herramientas de IA para la docencia. Inscríbase aquí.
+  - Botón: Ver más
+
+---
+### PÁGINA: COMUNICADOS (comunicados.html)
+---
+
+**Título de la página:** Comunicados | Portal de Coordinación Docente - UC
+
+**Encabezado de Página:**
+- Título: Comunicados y Avisos
+- Subtítulo: Manténgase informado sobre las últimas novedades y actualizaciones importantes.
+
+**Lista de Comunicados:**
+- **Comunicado 1:** (Igual que en Inicio)
+- **Comunicado 2:** (Igual que en Inicio)
+- **Comunicado 3:** (Igual que en Inicio)
+
+- **Comunicado 4:**
+  - Fecha: 15 de Julio, 2024
+  - Título: Cierre de Actas Periodo 2024-1
+  - Texto: Recordamos que la fecha límite para el cierre de actas es el próximo viernes. No habrá prórroga.
+  - Botón: Ver más
+
+- **Comunicado 5:**
+  - Fecha: 10 de Julio, 2024
+  - Título: Nuevas Políticas de Integridad Académica
+  - Texto: Se han actualizado las normativas sobre integridad académica y uso de Turnitin. Revise la documentación.
+  - Botón: Ver más
+
+---
+### PÁGINA: ENLACES ACADÉMICOS (enlaces.html)
+---
+
+**Título de la página:** Enlaces Académicos | Portal de Coordinación Docente - UC
+
+**Encabezado de Página:**
+- Título: Enlaces Académicos
+- Subtítulo: Acceso centralizado a plataformas, recursos y herramientas institucionales.
+
+**Categoría: Aulas / LMS:**
+- Título: Aulas / LMS
+- Descripción: Acceso a las plataformas de gestión de aprendizaje y aulas virtuales.
+- Enlaces:
+  - EVA (Entorno Virtual de Aprendizaje)
+  - Google Classroom
+  - Moodle Institucional
+
+**Categoría: Recursos Institucionales:**
+- Título: Recursos Institucionales
+- Descripción: Carpetas de Google Drive, Biblioteca y otros recursos de apoyo.
+- Enlaces:
+  - Google Drive Institucional
+  - Biblioteca Virtual
+  - Repositorio Institucional
+
+**Categoría: Soporte y Ayuda:**
+- Título: Soporte y Ayuda
+- Descripción: Canales de comunicación para soporte técnico y administrativo.
+- Enlaces:
+  - Mesa de Ayuda (Service Desk)
+  - Intranet de Colaboradores
+  - Contacto Académico
+
+---
+### PÁGINA: CALENDARIO (calendario.html)
+---
+
+**Título de la página:** Calendario | Portal de Coordinación Docente - UC
+
+**Encabezado de Página:**
+- Título: Calendario Académico
+- Subtítulo: Fechas y eventos importantes del periodo académico actual.
+
+**Sección: Calendario Interactivo:**
+- Título: Calendario Interactivo
+- Placeholder: Embedded Google Calendar irá aquí.
+- Botón: Abrir en Google Calendar
+
+**Sección: Fechas Clave:**
+- Título: Fechas Clave
+
+- **Evento 1:**
+  - Fecha: 15 AGO
+  - Título: Inicio de Clases
+  - Descripción: Inicio oficial del periodo académico 2024-2 para todas las modalidades.
+  - Enlace: Ver instructivo
+
+- **Evento 2:**
+  - Fecha: 20-25 SEP
+  - Título: Exámenes Parciales
+  - Descripción: Semana de evaluaciones parciales. Consultar rol de exámenes.
+  - Enlace: Ver rol
+
+- **Evento 3:**
+  - Fecha: 10 OCT
+  - Título: Último día para retiro de asignatura
+  - Descripción: Fecha límite para que los estudiantes soliciten el retiro de asignaturas.
+  - Enlace: Más información
+
+- **Evento 4:**
+  - Fecha: 15-20 DIC
+  - Título: Exámenes Finales
+  - Descripción: Semana de evaluaciones finales.
+  - Enlace: Ver rol
+
+- **Evento 5:**
+  - Fecha: 22 DIC
+  - Título: Cierre de Actas
+  - Descripción: Fecha límite para el registro de calificaciones finales en el sistema.
+  - Enlace: Ir al sistema
+
+---
+### PÁGINA: FORMATOS Y DOCUMENTOS (formatos.html)
+---
+
+**Título de la página:** Formatos y Documentos | Portal de Coordinación Docente - UC
+
+**Encabezado de Página:**
+- Título: Formatos y Documentos
+- Subtítulo: Acceda a las plantillas y documentos oficiales para la gestión académica y administrativa.
+
+**Categoría: Actas y Calificaciones:**
+- Título: Actas y Calificaciones
+- Descripción: Formatos para el registro y gestión de calificaciones.
+- Enlaces:
+  - Formato de Acta de Notas
+  - Consolidado de Asistencia
+
+**Categoría: Sílabos y Materiales:**
+- Título: Sílabos y Materiales
+- Descripción: Plantillas oficiales para la elaboración de sílabos y guías de aprendizaje.
+- Enlaces:
+  - Plantilla de Sílabo 2024-2
+  - Guía de Estilo APA 7ma Ed.
+
+**Categoría: Rúbricas de Evaluación:**
+- Título: Rúbricas de Evaluación
+- Descripción: Modelos de rúbricas para la evaluación de competencias.
+- Enlaces:
+  - Rúbrica para Foros
+  - Rúbrica para Proyectos
+
+**Categoría: Informes y Solicitudes:**
+- Título: Informes y Solicitudes
+- Descripción: Formatos para la presentación de informes y solicitudes administrativas.
+- Enlaces:
+  - Informe de Fin de Ciclo
+  - Solicitud de Licencia
+
+**Categoría: Manuales y Guías:**
+- Título: Manuales y Guías
+- Descripción: Documentación de apoyo para el uso de plataformas y procedimientos.
+- Enlaces:
+  - Manual de Uso de EVA
+  - Guía del Docente a Distancia
+
+---
+### PÁGINA: NORMATIVA Y LINEAMIENTOS (normativa.html)
+---
+
+**Título de la página:** Normativa | Portal de Coordinación Docente - UC
+
+**Encabezado de Página:**
+- Título: Normativa y Lineamientos
+- Subtítulo: Consulte las políticas y reglamentos que guían nuestra labor académica.
+
+**Categoría: Políticas y Reglamentos Académicos:**
+- Título: Políticas y Reglamentos Académicos
+- Descripción: Conjunto de normativas que rigen el proceso de enseñanza-aprendizaje y la vida académica.
+- Enlaces:
+  - Reglamento de Evaluación del Aprendizaje
+  - Política de Integridad Académica y Uso de Turnitin
+  - Lineamientos sobre el Uso Responsable de IA
+  - Política de Protección de Datos Personales
+  - Reglamento General de la Universidad
+
+---
+### PÁGINA: CAPACITACIONES (capacitaciones.html)
+---
+
+**Título de la página:** Capacitaciones | Portal de Coordinación Docente - UC
+
+**Encabezado de Página:**
+- Título: Capacitaciones Docentes
+- Subtítulo: Recursos y materiales de las sesiones de formación y desarrollo profesional.
+
+**Categoría: Capacitaciones Realizadas:**
+- Título: Capacitaciones Realizadas
+- Descripción: Acceda a las grabaciones y materiales de nuestras sesiones de formación docente.
+- Enlaces:
+  - Uso de IA en la Educación (Julio 2024) - Grabación
+  - Uso de IA en la Educación (Julio 2024) - Presentación
+  - Nuevas Estrategias de Evaluación (Mayo 2024) - Grabación
+  - Nuevas Estrategias de Evaluación (Mayo 2024) - Recursos
+  - Plataforma EVA: Nivel Avanzado (Marzo 2024) - Grabación
+
+---
+### PÁGINA: DIRECTORIO (directorio.html)
+---
+
+**Título de la página:** Directorio | Portal de Coordinación Docente - UC
+
+**Encabezado de Página:**
+- Título: Directorio de Contacto
+- Subtítulo: Canales de comunicación para consultas académicas y administrativas.
+
+**Sección: Coordinación Académica:**
+- Título: Coordinación Académica
+- Carreras: Ingeniería de Sistemas e Informática, Ingeniería Empresarial
+- Modalidad: A Distancia
+- Correo de contacto: coordinacion.sistemas.ad@continental.edu.pe
+- Horario de atención: Lunes a Viernes de 9:00 a 18:00 hrs.
+
+**Sección: Canales de Soporte:**
+- Título: Canales de Soporte
+- Descripción: Utilice los siguientes botones para contactar con los equipos correspondientes.
+- Botones:
+  - Contactar por Correo
+  - Ir a Mesa de Ayuda
+  - Contactar por Teams
+
+---
+### PIE DE PÁGINA (común a todas las páginas)
+---
+
+- Texto de Copyright: &copy; 2024 Universidad Continental. Todos los derechos reservados.
+- Aclaración: Este es un portal de coordinación interna para docentes.

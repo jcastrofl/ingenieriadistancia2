@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Normativa | Portal de Coordinación Docente - UC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      body { font-family: 'Montserrat', sans-serif; }
+      :root { --color-primary: #004990; --color-secondary: #f27d00; }
+       .page-header-bg {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://placehold.co/1920x300/e2e8f0/e2e8f0?text=.');
+        background-size: cover;
+        background-position: center;
+      }
+    </style>
+</head>
+<body class="bg-gray-50">
+  <div class="min-h-screen flex flex-col">
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <div class="flex-shrink-0">
+            <a href="index.html" class="flex items-center space-x-3">
+              <svg class="h-10 w-auto" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="48" fill="var(--color-primary)"/>
+                <path d="M30 70L50 30L70 70H30Z" fill="var(--color-secondary)"/>
+                <path d="M40 70L50 50L60 70H40Z" fill="white"/>
+              </svg>
+              <div class="flex flex-col">
+                <span class="font-extrabold text-sm md:text-lg" style="color: var(--color-primary);">Coordinación Académica</span>
+                <span class="text-xs md:text-sm font-medium text-gray-500">Ingeniería de Sistemas e Informática e Ingeniería Empresarial</span>
+              </div>
+            </a>
+          </div>
+          <nav class="hidden md:block">
+            <div class="flex items-center space-x-4">
+              <a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Inicio</a>
+              <a href="comunicados.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Comunicados</a>
+              <a href="enlaces.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Enlaces Académicos</a>
+              <a href="calendario.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Calendario</a>
+              <a href="formatos.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Formatos</a>
+              <a href="normativa.html" class="px-3 py-2 rounded-md text-sm font-medium text-white" style="background-color: var(--color-secondary);">Normativa</a>
+              <a href="capacitaciones.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Capacitaciones</a>
+              <a href="directorio.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">Directorio</a>
+            </div>
+          </nav>
+          <div class="md:hidden">
+            <button id="menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:bg-gray-200 focus:outline-none">
+              <span class="sr-only">Abrir menú principal</span>
+              <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+          <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Inicio</a>
+          <a href="comunicados.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Comunicados</a>
+          <a href="enlaces.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Enlaces Académicos</a>
+          <a href="calendario.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Calendario</a>
+          <a href="formatos.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Formatos</a>
+          <a href="normativa.html" class="block px-3 py-2 rounded-md text-base font-medium text-white" style="background-color: var(--color-secondary);">Normativa</a>
+          <a href="capacitaciones.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Capacitaciones</a>
+          <a href="directorio.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:bg-orange-100">Directorio</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-grow">
+      <div class="page-header-bg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 text-white text-center">
+          <h1 class="text-4xl md:text-5xl font-extrabold">Normativa y Lineamientos</h1>
+          <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-200">Consulte las políticas y reglamentos que guían nuestra labor académica.</p>
+        </div>
+      </div>
+
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+        <div class="bg-white p-6 md:p-8 rounded-lg shadow-md max-w-4xl mx-auto">
+          <div>
+            <h2 class="text-xl font-bold mb-2" style="color: var(--color-primary);">Políticas y Reglamentos Académicos</h2>
+            <p class="text-gray-600 mb-6">Conjunto de normativas que rigen el proceso de enseñanza-aprendizaje y la vida académica.</p>
+            <div class="space-y-3">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center p-4 rounded-lg transition-colors border hover:border-orange-400 hover:bg-orange-50"><div class="p-2 bg-orange-100 rounded-full mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" style="color: var(--color-secondary);" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg></div><span class="flex-grow font-medium text-gray-700">Reglamento de Evaluación del Aprendizaje</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-gray-400 group-hover:text-gray-600 transition-transform group-hover:translate-x-1"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-8.5a.75.75 0 00-.75-.75h-8.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"></path></svg></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center p-4 rounded-lg transition-colors border hover:border-orange-400 hover:bg-orange-50"><div class="p-2 bg-orange-100 rounded-full mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" style="color: var(--color-secondary);" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg></div><span class="flex-grow font-medium text-gray-700">Política de Integridad Académica y Uso de Turnitin</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-gray-400 group-hover:text-gray-600 transition-transform group-hover:translate-x-1"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-8.5a.75.75 0 00-.75-.75h-8.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"></path></svg></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center p-4 rounded-lg transition-colors border hover:border-orange-400 hover:bg-orange-50"><div class="p-2 bg-orange-100 rounded-full mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" style="color: var(--color-secondary);" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg></div><span class="flex-grow font-medium text-gray-700">Lineamientos sobre el Uso Responsable de IA</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-gray-400 group-hover:text-gray-600 transition-transform group-hover:translate-x-1"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-8.5a.75.75 0 00-.75-.75h-8.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"></path></svg></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center p-4 rounded-lg transition-colors border hover:border-orange-400 hover:bg-orange-50"><div class="p-2 bg-orange-100 rounded-full mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" style="color: var(--color-secondary);" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg></div><span class="flex-grow font-medium text-gray-700">Política de Protección de Datos Personales</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-gray-400 group-hover:text-gray-600 transition-transform group-hover:translate-x-1"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-8.5a.75.75 0 00-.75-.75h-8.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"></path></svg></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center p-4 rounded-lg transition-colors border hover:border-orange-400 hover:bg-orange-50"><div class="p-2 bg-orange-100 rounded-full mr-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" style="color: var(--color-secondary);" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18c-2.305 0-4.408.867-6 2.292m0-14.25v14.25" /></svg></div><span class="flex-grow font-medium text-gray-700">Reglamento General de la Universidad</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5 text-gray-400 group-hover:text-gray-600 transition-transform group-hover:translate-x-1"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-8.5a.75.75 0 00-.75-.75h-8.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"></path></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer style="background-color: var(--color-primary);" class="text-white">
+      <div class="container mx-auto py-6 px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-sm">&copy; 2024 Universidad Continental. Todos los derechos reservados.</p>
+        <p class="text-xs mt-1">Este es un portal de coordinación interna para docentes.</p>
+      </div>
+    </footer>
+  </div>
+  <script>
+    const menuButton = document.getElementById('menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuButton && mobileMenu) {
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    }
+  </script>
+</body>
+</html>
